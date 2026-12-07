@@ -1,0 +1,37 @@
+PERBAIKAN FRONTEND THE MASTER
+
+Ekstrak seluruh isi ZIP ke C:\THE MASTER. File jalankan-frontend.cjs
+harus berada di folder yang sama dengan artisan.
+
+Biarkan Laravel berjalan di terminal pertama. Jika perlu menyalakannya,
+jalankan perintah berikut di PowerShell.
+
+    cd "C:\THE MASTER"
+    php artisan serve
+
+Buka terminal PowerShell kedua dan jalankan.
+
+    cd "C:\THE MASTER"
+    node .\jalankan-frontend.cjs
+
+Setelah Next.js menampilkan Ready, buka http://localhost:3000.
+Penyiapan pertama memasang dependensi lokal dengan npm dan butuh internet.
+Folder kerja Next.js adalah .runtime\the-master-next-work. Versi ini
+menyalin src saat dijalankan. Tekan Ctrl+C dan jalankan ulang skrip setelah
+mengubah file di src atau pengaturan Next.js.
+
+Jika port 3000 atau 8000 dipakai aplikasi lain, sesuaikan angka berikut
+di terminal kedua sebelum menjalankan skrip. Port Laravel harus mengikuti
+alamat yang tertulis pada terminal pertama.
+
+    $env:THE_MASTER_FRONTEND_PORT = "3001"
+    $env:THE_MASTER_LARAVEL_PORT = "8001"
+
+Skrip memeriksa referensi kelas foto katalog Laravel yang keliru pada paket
+lama. Jika ditemukan, skrip menyimpan salinan file Blade lama di folder
+kerja, membetulkan referensinya, dan membersihkan cache tampilan Laravel.
+
+Alamat port 8000 melayani Laravel. Apabila masih muncul 500 di port itu,
+muat ulang halaman dan periksa pesan ERROR terakhir pada file log terbaru
+di storage\logs. Pesan pertama biasanya menunjukkan file atau konfigurasi
+yang perlu ditangani.
