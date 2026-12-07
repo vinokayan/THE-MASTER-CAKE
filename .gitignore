@@ -1,34 +1,9 @@
-# Laravel
-backend/vendor/
-backend/.env
-backend/node_modules/
-backend/.phpunit.result.cache
-backend/*.zip
-
-# Laravel cache
-backend/storage/framework/cache/*
-backend/storage/framework/sessions/*
-backend/storage/framework/views/*
-
-# Next.js
-frontend/node_modules/
-frontend/.next/
-frontend/out
-
-# Environment
-.env
-.env.local
-
-# Logs
-*.log
-
-# IDE
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Archive
-*.zip
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+*.tsbuildinfo
+playwright-report/
+test-results/
+.runtime/
